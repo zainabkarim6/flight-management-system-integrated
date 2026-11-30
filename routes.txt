@@ -1,0 +1,4 @@
+lahore,Karachi,1200
+lahore,islamabad,270
+islamabad,peshawar,180
+islamabad,karachi,180

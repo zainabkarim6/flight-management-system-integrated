@@ -1,0 +1,4 @@
+101,lahore,Karachi,PIA,08:00,10:00,2,15000,Scheduled,0,100
+102,lahore,islamabad,AirBlue,09:30,10:30,1,8000,Delayed,15,215
+103,islamabad,peshawar,SereneBlue,12:00,14:15,2.25,18000,Delayed,30,230
+104,islamabad,karachi,SereneBlue,12:00,14:15,2.25,18000,Departed,30,0
